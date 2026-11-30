@@ -1381,5 +1381,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-11-30 05:24:11"
+  },
+  "bazar_36201420": {
+    "id": "bazar_36201420",
+    "title": "Електротехник c дългогодишен опит - гр. София - Ел. услуги",
+    "url": "https://bazar.bg/obiava-36201420/elektrotehnik-c-dalgogodishen-opit-gr-sofiia-el-uslugi",
+    "url_hash": "e431cf96298cf29fe5f4450eac4ab514",
+    "phone": "0897902665",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-11-30 06:02:44"
   }
 }
