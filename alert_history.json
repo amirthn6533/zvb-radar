@@ -1371,5 +1371,15 @@
     "location": "гр. София",
     "alerted_at": "2026-11-28 18:07:37",
     "digest_sent": true
+  },
+  "bazar_47103956": {
+    "id": "bazar_47103956",
+    "title": "Миксер с вграден усилвател Guarda PMX-600",
+    "url": "https://bazar.bg/obiava-47103956/mikser-s-vgraden-usilvatel-guarda-pmx-600",
+    "url_hash": "4787a6c080701b3eb3f1339b4a3f3a5c",
+    "phone": "0879832911",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-11-30 05:24:11"
   }
 }

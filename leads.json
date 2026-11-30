@@ -1,84 +1,4 @@
 {
-  "bazar_56048296": {
-    "id": "bazar_56048296",
-    "title": "Електрообзавеждане",
-    "url": "https://bazar.bg/obiava-56048296/elektroobzavezhdane",
-    "source": "Bazar.bg",
-    "keyword": "търся електротехник софия",
-    "category": "urgent_client",
-    "category_label": "🎯 Директен клиент / Спешна заявка (کارفرمای مستقیم)",
-    "location": "гр. София",
-    "phone": "0882 223 818",
-    "found_at": "2026-11-22 12:56",
-    "value_tier": "STANDARD"
-  },
-  "bazar_54326948": {
-    "id": "bazar_54326948",
-    "title": "Търся шофьор с категория Ц за работа на контейнеровоз за строителни отпадъци",
-    "url": "https://bazar.bg/obiava-54326948/tarsia-shofor-s-kategoriia-ts-za-rabota-na-konteynerowoz-za-stroitelni-otpadatsi",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "urgent_client",
-    "category_label": "🎯 Директен клиент / Спешна заявка (کارفرمای مستقیم)",
-    "location": "гр. София",
-    "phone": "0888 333 724",
-    "found_at": "2026-11-22 12:56",
-    "value_tier": "STANDARD"
-  },
-  "bazar_57010372": {
-    "id": "bazar_57010372",
-    "title": "Продава КЪЩА, гр. София, с. Световрачене",
-    "url": "https://bazar.bg/obiava-57010372/prodava-kashta-gr-sofiia-s-svetovrachene",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0877 309 550",
-    "found_at": "2026-11-22 14:13",
-    "value_tier": "VIP_COMMERCIAL_VILLA"
-  },
-  "bazar_56938161": {
-    "id": "bazar_56938161",
-    "title": "ПРОДАВА 2-СТАЕН АПАРТАМЕНТ В ЛЮЛИН 4, БЛ. 436 след основен ремонт",
-    "url": "https://bazar.bg/obiava-56938161/prodava-2-staen-apartament-v-lyulin-4-bl-436-sled-osnoven-remont",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0876 341 002",
-    "found_at": "2026-11-22 20:53",
-    "value_tier": "SMALL_FAST_REPAIR"
-  },
-  "bazar_56186070": {
-    "id": "bazar_56186070",
-    "title": "Продава КЪЩА, гр. София, Суходол",
-    "url": "https://bazar.bg/obiava-56186070/prodava-kashta-gr-sofiia-suhodol",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0894 661 627",
-    "found_at": "2026-11-22 21:52",
-    "value_tier": "VIP_COMMERCIAL_VILLA"
-  },
-  "zap_705197": {
-    "id": "zap_705197",
-    "title": "[ВИ АЙ ПИ БРАНДС ЕООД] Активен обект: Оперативен счетоводител гр.София, 23:46  часа на  22.11",
-    "description": "Оперативен счетоводител гр.София. 705197  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Административни дейности › Оперативен счетоводител Добавено в твоите Избрани обяви Оперативен счетоводител ОПЕРАТИВЕН СЧЕТОВОДИТЕЛ 📍 Месторабота: гр. София, ж.к. Гео Милев Търсим организиран и отговорен Оперативен",
-    "manager": "",
-    "url": "https://www.zaplata.bg/administrativni-deynosti/sofia/705197/operativen-schetovoditel/",
-    "source": "Zaplata.bg / KSB",
-    "keyword": "Активно строителство и електро в София",
-    "category": "contractor",
-    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
-    "location": "гр. София",
-    "phone": "0899 310 777",
-    "found_at": "2026-11-22 21:56",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
   "zap_705244": {
     "id": "zap_705244",
     "title": "[Строителна Компания София] Активен обект: Оператор в производство гр.София, 08:53  часа на  23.11",
@@ -209,5 +129,18 @@
     "phone": "0877 000 354",
     "found_at": "2026-11-27 09:38",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_47103956": {
+    "id": "bazar_47103956",
+    "title": "Миксер с вграден усилвател Guarda PMX-600",
+    "url": "https://bazar.bg/obiava-47103956/mikser-s-vgraden-usilvatel-guarda-pmx-600",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????? ??????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0879 832 911",
+    "found_at": "2026-11-30 05:20",
+    "value_tier": "STANDARD"
   }
 }
