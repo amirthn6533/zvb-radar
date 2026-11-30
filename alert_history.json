@@ -1391,5 +1391,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-11-30 06:02:44"
+  },
+  "zap_705536": {
+    "id": "zap_705536",
+    "title": "[Строителна Компания София] Активен обект: Driver гр.София, 09:31  часа на  30.11",
+    "url": "https://www.zaplata.bg/shofiori-i-kurieri/sofia/705536/driver/",
+    "url_hash": "878cf279b15a2bd2031fe248082819c7",
+    "phone": "0893974884",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-11-30 07:38:55"
   }
 }

@@ -1,19 +1,4 @@
 {
-  "zap_705244": {
-    "id": "zap_705244",
-    "title": "[Строителна Компания София] Активен обект: Оператор в производство гр.София, 08:53  часа на  23.11",
-    "description": "Оператор в производство гр.София. 705244  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Производство › Оператор в производство Добавено в твоите Избрани обяви Оператор в производство Kато агенция за подбор, ние в HUMAN POWER BG работим с някои от най-добрите и най-големи международни компании в бранш",
-    "manager": "",
-    "url": "https://www.zaplata.bg/proizvodstvo/sofia/705244/operator-v-proizvodstvo/",
-    "source": "Zaplata.bg / KSB",
-    "keyword": "Активно строителство и електро в София",
-    "category": "contractor",
-    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
-    "location": "гр. София",
-    "phone": "0878 355 948",
-    "found_at": "2026-11-23 07:12",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
   "zap_705310": {
     "id": "zap_705310",
     "title": "[Строителна Компания София] Активен обект: Технически ръководител - строителен обект",
@@ -155,5 +140,20 @@
     "phone": "0897 902 665",
     "found_at": "2026-11-30 05:58",
     "value_tier": "STANDARD"
+  },
+  "zap_705536": {
+    "id": "zap_705536",
+    "title": "[Строителна Компания София] Активен обект: Driver гр.София, 09:31  часа на  30.11",
+    "description": "Driver гр.София. 705536  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Шофьори и куриери › Driver Добавено в твоите Избрани обяви Driver DRIVER WANTED - NIGHT SHIFT (COURIER COMPANY, SOFIA) We are looking for a responsible and honest driver for night classes in Sofia. What we offer: Working hours: Ni",
+    "manager": "",
+    "url": "https://www.zaplata.bg/shofiori-i-kurieri/sofia/705536/driver/",
+    "source": "Zaplata.bg / KSB",
+    "keyword": "Активно строителство и електро в София",
+    "category": "contractor",
+    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
+    "location": "гр. София",
+    "phone": "0893 974 884",
+    "found_at": "2026-11-30 07:38",
+    "value_tier": "LARGE_TURNKEY_B2B"
   }
 }
