@@ -1415,5 +1415,15 @@
     "location": "гр. София",
     "alerted_at": "2026-11-30 09:05:04",
     "digest_sent": true
+  },
+  "zap_701387": {
+    "id": "zap_701387",
+    "title": "[Строителна Компания София] Активен обект: Служител за производство на тесто гр.София, 14:36  часа на  01.12",
+    "url": "https://www.zaplata.bg/proizvodstvo/sofia/701387/sluzhitel-za-proizvodstvo-na-testo/",
+    "url_hash": "d09f4085a2d27f705ce32587bf53f81b",
+    "phone": "0897877985",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-01 13:19:44"
   }
 }
