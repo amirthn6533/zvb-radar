@@ -1424,6 +1424,7 @@
     "phone": "0897877985",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-01 13:19:44"
+    "alerted_at": "2026-12-01 18:08:56",
+    "digest_sent": true
   }
 }
