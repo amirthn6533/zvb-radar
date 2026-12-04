@@ -1436,5 +1436,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-04 09:57:08"
+  },
+  "zap_705788": {
+    "id": "zap_705788",
+    "title": "[Строителна Компания София] Активен обект: Лекар специалист Клинична хематология гр.София, 11:01  часа на  0",
+    "url": "https://www.zaplata.bg/zdraveopazvane-meditsinski-rabotnitsi/sofia/705788/lekar-spetsialist-klinichna-hematologiia/",
+    "url_hash": "76b4c420b592ecec27ac8bcbbcf6516f",
+    "phone": "029315001",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-04 10:11:02"
   }
 }
