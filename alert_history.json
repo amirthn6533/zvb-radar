@@ -1468,7 +1468,8 @@
     "phone": "0887994366",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-07 06:57:34"
+    "alerted_at": "2026-12-07 09:03:48",
+    "digest_sent": true
   },
   "bazar_57177254": {
     "id": "bazar_57177254",
@@ -1478,6 +1479,7 @@
     "phone": "0898474906",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-07 06:57:35"
+    "alerted_at": "2026-12-07 09:03:48",
+    "digest_sent": true
   }
 }
