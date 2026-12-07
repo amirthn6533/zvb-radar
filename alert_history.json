@@ -1459,5 +1459,25 @@
     "location": "гр. София",
     "alerted_at": "2026-12-05 09:10:40",
     "digest_sent": true
+  },
+  "bazar_57136798": {
+    "id": "bazar_57136798",
+    "title": "Ремонт на битова техника в София – Ал Бел Сервиз",
+    "url": "https://bazar.bg/obiava-57136798/remont-na-bitova-tehnika-v-sofiia-al-bel-serviz",
+    "url_hash": "52838463bc47861e28fa1148146c3852",
+    "phone": "0887994366",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-07 06:57:34"
+  },
+  "bazar_57177254": {
+    "id": "bazar_57177254",
+    "title": "Електроуслуги и абонаментна електроподдръжка – СТОЕВ ЕЛ ЕООД – София",
+    "url": "https://bazar.bg/obiava-57177254/elektrouslugi-i-abonamentna-elektropoddrazhka-stoev-el-eood-sofiia",
+    "url_hash": "ba0d79f15bbdc79eac65f997cb6a7c8e",
+    "phone": "0898474906",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-07 06:57:35"
   }
 }
