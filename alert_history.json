@@ -1490,6 +1490,7 @@
     "phone": "0892212060",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-07 16:19:50"
+    "alerted_at": "2026-12-08 09:18:07",
+    "digest_sent": true
   }
 }
