@@ -1492,5 +1492,15 @@
     "location": "гр. София",
     "alerted_at": "2026-12-08 09:18:07",
     "digest_sent": true
+  },
+  "bazar_22921769": {
+    "id": "bazar_22921769",
+    "title": "Силикагел сашета",
+    "url": "https://bazar.bg/obiava-22921769/silikagel-sasheta",
+    "url_hash": "3078e04d15dce6914775b85e385280d9",
+    "phone": "0898654085",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-09 01:40:32"
   }
 }
