@@ -1502,5 +1502,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-09 01:40:32"
+  },
+  "bazar_54202408": {
+    "id": "bazar_54202408",
+    "title": "Електроуслуги и Изграждане на Ел Инсталации",
+    "url": "https://bazar.bg/obiava-54202408/elektrouslugi-i-izgrazhdane-na-el-instalatsii",
+    "url_hash": "31ce810e820d23c30718527292794211",
+    "phone": "0884574114",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-09 02:23:47"
   }
 }
