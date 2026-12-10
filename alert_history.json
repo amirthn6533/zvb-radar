@@ -1514,5 +1514,15 @@
     "location": "гр. София",
     "alerted_at": "2026-12-09 09:11:34",
     "digest_sent": true
+  },
+  "zap_706011": {
+    "id": "zap_706011",
+    "title": "[Строителна Компания София] Активен обект: СКЛАДОВ РАБОТНИК – ПРИЕМЧИК",
+    "url": "https://www.zaplata.bg/proizvodstvo/sofia/706011/skladov-rabotnik-priemchik/",
+    "url_hash": "129370ed560e0c1728f5d9660c2a9a30",
+    "phone": "0899012025",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-10 20:34:41"
   }
 }
