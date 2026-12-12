@@ -1,47 +1,4 @@
 {
-  "zap_705768": {
-    "id": "zap_705768",
-    "title": "[АЛФА КОНСУЛТ БЪЛГАРИЯ ООД] Активен обект: Дивизионен ръководител – ремонти и отстраняване на течове – София",
-    "description": "Дивизионен ръководител – ремонти и отстраняване на течове – София гр.София. 705768  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Ремонт, Сервиз, Поддръжка › Дивизионен ръководител – ремонти и отстраняване на течове – София Добавено в твоите Избрани обяви Дивизионен ръководител – ремонти и отстранява",
-    "manager": "",
-    "url": "https://www.zaplata.bg/remont-serviz-poddrazhka/sofia/705768/divizionen-rakovoditel-remonti-i-otstraniavane-na-techove-sofiia/",
-    "source": "Zaplata.bg / KSB",
-    "keyword": "Активно строителство и електро в София",
-    "category": "contractor",
-    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
-    "location": "гр. София",
-    "phone": "0898 413 320",
-    "found_at": "2026-12-04 09:57",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
-  "zap_705788": {
-    "id": "zap_705788",
-    "title": "[Строителна Компания София] Активен обект: Лекар специалист Клинична хематология гр.София, 11:01  часа на  0",
-    "description": "Лекар специалист Клинична хематология гр.София. 705788  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Здравеопазване (Медицински работници) › Лекар специалист Клинична хематология Добавено в твоите Избрани обяви Лекар специалист Клинична хематология ДКЦ VII София ЕООД е едно от водещите лечебни завед",
-    "manager": "",
-    "url": "https://www.zaplata.bg/zdraveopazvane-meditsinski-rabotnitsi/sofia/705788/lekar-spetsialist-klinichna-hematologiia/",
-    "source": "Zaplata.bg / KSB",
-    "keyword": "Активно строителство и електро в София",
-    "category": "contractor",
-    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
-    "location": "гр. София",
-    "phone": "02 931 50 01",
-    "found_at": "2026-12-04 10:11",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
-  "bazar_30584821": {
-    "id": "bazar_30584821",
-    "title": "Cordes BPO 5% Gel / Кордес 5% гел 30гр. с бензоилпероксид крем против АКНЕ НАЛИЧНО!!!",
-    "url": "https://bazar.bg/obiava-30584821/cordes-bpo-5-gel-kordes-5-gel-30gr-s-benzoilperoksid-krem-protiw-akne-nalichno",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0876 971 301",
-    "found_at": "2026-12-04 18:43",
-    "value_tier": "STANDARD"
-  },
   "bazar_57136798": {
     "id": "bazar_57136798",
     "title": "Ремонт на битова техника в София – Ал Бел Сервиз",
@@ -123,5 +80,18 @@
     "phone": "0899 012 025",
     "found_at": "2026-12-10 20:34",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_38651138": {
+    "id": "bazar_38651138",
+    "title": "PS4 SLIM или PS4 PRO fan Sony PlayStation охладител вентилатор охлаждане",
+    "url": "https://bazar.bg/obiava-38651138/ps4-slim-ili-ps4-pro-fan-sony-playstation-ohladitel-wentilator-ohlazhdane",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0886 689 964",
+    "found_at": "2026-12-12 04:30",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }
