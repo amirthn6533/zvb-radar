@@ -1536,5 +1536,15 @@
     "location": "гр. София",
     "alerted_at": "2026-12-12 09:04:11",
     "digest_sent": true
+  },
+  "bazar_56521756": {
+    "id": "bazar_56521756",
+    "title": "Ремонт на платки за климатици – Инверторна електроника",
+    "url": "https://bazar.bg/obiava-56521756/remont-na-platki-za-klimatitsi-invertorna-elektronika",
+    "url_hash": "55432613c40a717e9ae4f34afd29838a",
+    "phone": "0889590549",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-12 20:11:44"
   }
 }
