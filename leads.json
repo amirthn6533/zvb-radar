@@ -119,5 +119,18 @@
     "phone": "0895 618 234",
     "found_at": "2026-12-13 05:40",
     "value_tier": "STANDARD"
+  },
+  "bazar_54613392": {
+    "id": "bazar_54613392",
+    "title": "Вътрешни ремонти и довършителни работи в София",
+    "url": "https://bazar.bg/obiava-54613392/vatreshni-remonti-i-dovarshitelni-raboti-v-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "ремонт на ел инсталация софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0879 180 132",
+    "found_at": "2026-12-13 08:42",
+    "value_tier": "STANDARD"
   }
 }

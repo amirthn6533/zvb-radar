@@ -1556,5 +1556,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-13 05:47:33"
+  },
+  "bazar_54613392": {
+    "id": "bazar_54613392",
+    "title": "Вътрешни ремонти и довършителни работи в София",
+    "url": "https://bazar.bg/obiava-54613392/vatreshni-remonti-i-dovarshitelni-raboti-v-sofiia",
+    "url_hash": "9d12c8a776e1f8375bbf2242058b9bbe",
+    "phone": "0879180132",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-13 08:49:30"
   }
 }
