@@ -1545,7 +1545,8 @@
     "phone": "0889590549",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-12 20:11:44"
+    "alerted_at": "2026-12-14 09:11:07",
+    "digest_sent": true
   },
   "bazar_57087139": {
     "id": "bazar_57087139",
@@ -1555,7 +1556,8 @@
     "phone": "0895618234",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-13 05:47:33"
+    "alerted_at": "2026-12-14 09:11:07",
+    "digest_sent": true
   },
   "bazar_54613392": {
     "id": "bazar_54613392",
@@ -1565,6 +1567,7 @@
     "phone": "0879180132",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-13 08:49:30"
+    "alerted_at": "2026-12-14 09:11:07",
+    "digest_sent": true
   }
 }
