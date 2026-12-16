@@ -1600,6 +1600,7 @@
     "phone": "0886006862",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-16 15:50:55"
+    "alerted_at": "2026-12-16 18:03:28",
+    "digest_sent": true
   }
 }
