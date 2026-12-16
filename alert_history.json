@@ -1591,5 +1591,15 @@
     "location": "гр. София",
     "alerted_at": "2026-12-16 09:03:37",
     "digest_sent": true
+  },
+  "zap_706242": {
+    "id": "zap_706242",
+    "title": "[АЛФА КОНСУЛТ БЪЛГАРИЯ ООД] Активен обект: Общ работник в арматурен цех – София",
+    "url": "https://www.zaplata.bg/arhitektura-stroitelstvo-i-gradoustroystvo/sofia/706242/obsht-rabotnik-v-armaturen-tseh-sofiia/",
+    "url_hash": "0b5dccce590173160d6a31244ecd63fc",
+    "phone": "0886006862",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-16 15:50:55"
   }
 }
