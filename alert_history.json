@@ -1578,7 +1578,8 @@
     "phone": "029702758",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-15 10:52:04"
+    "alerted_at": "2026-12-16 09:03:37",
+    "digest_sent": true
   },
   "zap_704279": {
     "id": "zap_704279",
@@ -1588,6 +1589,7 @@
     "phone": "0888591697",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-16 08:17:04"
+    "alerted_at": "2026-12-16 09:03:37",
+    "digest_sent": true
   }
 }
