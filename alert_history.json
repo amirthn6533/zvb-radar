@@ -1579,5 +1579,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-15 10:52:04"
+  },
+  "zap_704279": {
+    "id": "zap_704279",
+    "title": "[МРЕЖИ СОЛАР СИСТЕМ КЪМПАНИ ЕООД] Активен обект: МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ гр.София, 10:01  часа",
+    "url": "https://www.zaplata.bg/remont-serviz-poddrazhka/sofia/704279/montazhnik-tehnik-telekomunikatsionni-mrezhi/",
+    "url_hash": "22ac3fa5db7a97162196fe9fb4d66fd6",
+    "phone": "0888591697",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-16 08:17:04"
   }
 }

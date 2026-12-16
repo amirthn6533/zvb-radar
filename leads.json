@@ -1,30 +1,4 @@
 {
-  "bazar_22921769": {
-    "id": "bazar_22921769",
-    "title": "Силикагел сашета",
-    "url": "https://bazar.bg/obiava-22921769/silikagel-sasheta",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????????????????? ??????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0898 654 085",
-    "found_at": "2026-12-09 01:35",
-    "value_tier": "STANDARD"
-  },
-  "bazar_54202408": {
-    "id": "bazar_54202408",
-    "title": "Електроуслуги и Изграждане на Ел Инсталации",
-    "url": "https://bazar.bg/obiava-54202408/elektrouslugi-i-izgrazhdane-na-el-instalatsii",
-    "source": "Bazar.bg",
-    "keyword": "смяна на ел табло софия",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0884 574 114",
-    "found_at": "2026-12-09 02:17",
-    "value_tier": "STANDARD"
-  },
   "zap_706011": {
     "id": "zap_706011",
     "title": "[Строителна Компания София] Активен обект: СКЛАДОВ РАБОТНИК – ПРИЕМЧИК",
@@ -105,6 +79,21 @@
     "location": "гр. София",
     "phone": "02 970 27 58",
     "found_at": "2026-12-15 10:52",
+    "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "zap_704279": {
+    "id": "zap_704279",
+    "title": "[МРЕЖИ СОЛАР СИСТЕМ КЪМПАНИ ЕООД] Активен обект: МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ гр.София, 10:01  часа ",
+    "description": "МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ гр.София. 704279  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Ремонт, Сервиз, Поддръжка › МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ Добавено в твоите Избрани обяви МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ МОНТАЖНИК/ ТЕХНИК ТЕЛЕКОМУНИКАЦИОННИ МРЕЖИ # Опи",
+    "manager": "",
+    "url": "https://www.zaplata.bg/remont-serviz-poddrazhka/sofia/704279/montazhnik-tehnik-telekomunikatsionni-mrezhi/",
+    "source": "Zaplata.bg / KSB",
+    "keyword": "Активно строителство и електро в София",
+    "category": "contractor",
+    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
+    "location": "гр. София",
+    "phone": "0888 591 697",
+    "found_at": "2026-12-16 08:17",
     "value_tier": "LARGE_TURNKEY_B2B"
   }
 }
