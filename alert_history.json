@@ -1622,5 +1622,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-17 01:19:59"
+  },
+  "bazar_56452895": {
+    "id": "bazar_56452895",
+    "title": "Електроуслуги и ремонти град София и София област",
+    "url": "https://bazar.bg/obiava-56452895/elektrouslugi-i-remonti-grad-sofiia-i-sofiia-oblast",
+    "url_hash": "08d64fc06318bbef4442711f8b277bf0",
+    "phone": "0876064850",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 05:04:09"
   }
 }
