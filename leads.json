@@ -110,5 +110,31 @@
     "phone": "0886 006 862",
     "found_at": "2026-12-16 15:50",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_56130883": {
+    "id": "bazar_56130883",
+    "title": "Продава ОФИС, гр. София, Център",
+    "url": "https://bazar.bg/obiava-56130883/prodava-ofis-gr-sofiia-tsentar",
+    "source": "Bazar.bg",
+    "keyword": "ремонт на ел инсталация софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0888 252 810",
+    "found_at": "2026-12-17 01:14",
+    "value_tier": "VIP_COMMERCIAL_VILLA"
+  },
+  "bazar_53325872": {
+    "id": "bazar_53325872",
+    "title": "Видео диагностика и ремонт на вградени структури без къртене – София",
+    "url": "https://bazar.bg/obiava-53325872/wideo-diagnostika-i-remont-na-wgradeni-strukturi-bez-kartene-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "ремонт на ел инсталация софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0887 235 554",
+    "found_at": "2026-12-17 01:14",
+    "value_tier": "STANDARD"
   }
 }

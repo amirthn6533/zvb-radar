@@ -1602,5 +1602,25 @@
     "location": "гр. София",
     "alerted_at": "2026-12-16 18:03:28",
     "digest_sent": true
+  },
+  "bazar_56130883": {
+    "id": "bazar_56130883",
+    "title": "Продава ОФИС, гр. София, Център",
+    "url": "https://bazar.bg/obiava-56130883/prodava-ofis-gr-sofiia-tsentar",
+    "url_hash": "b49a35c3de03cc9833dfc8c944f69582",
+    "phone": "0888252810",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 01:19:58"
+  },
+  "bazar_53325872": {
+    "id": "bazar_53325872",
+    "title": "Видео диагностика и ремонт на вградени структури без къртене – София",
+    "url": "https://bazar.bg/obiava-53325872/wideo-diagnostika-i-remont-na-wgradeni-strukturi-bez-kartene-sofiia",
+    "url_hash": "f1df045d171b1ae245093abda6bbc799",
+    "phone": "0887235554",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 01:19:59"
   }
 }
