@@ -1632,5 +1632,25 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-17 05:04:09"
+  },
+  "bazar_54518218": {
+    "id": "bazar_54518218",
+    "title": "Сервиз в София – Ремонт на компютри,лаптопи, телевизори и малки електроуреди",
+    "url": "https://bazar.bg/obiava-54518218/serwiz-w-sofiia-remont-na-kompyutri-laptopi-telewizori-i-malki-elektrouredi",
+    "url_hash": "2ea147b9b3fa34c069a6c64d905717a7",
+    "phone": "0899184553",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 10:17:27"
+  },
+  "bazar_11560377": {
+    "id": "bazar_11560377",
+    "title": "Ремонт на автостъкла на Ваш адрес - София",
+    "url": "https://bazar.bg/obiava-11560377/remont-na-awtostakla-na-wash-adres-sofiia",
+    "url_hash": "7afa33205e4e0536b7d0cf60c96c8081",
+    "phone": "0885325590",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 10:17:28"
   }
 }

@@ -149,5 +149,31 @@
     "phone": "0876 064 850",
     "found_at": "2026-12-17 04:57",
     "value_tier": "STANDARD"
+  },
+  "bazar_54518218": {
+    "id": "bazar_54518218",
+    "title": "Сервиз в София – Ремонт на компютри,лаптопи, телевизори и малки електроуреди",
+    "url": "https://bazar.bg/obiava-54518218/serwiz-w-sofiia-remont-na-kompyutri-laptopi-telewizori-i-malki-elektrouredi",
+    "source": "Bazar.bg",
+    "keyword": "смяна на ел табло софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0899 184 553",
+    "found_at": "2026-12-17 10:09",
+    "value_tier": "STANDARD"
+  },
+  "bazar_11560377": {
+    "id": "bazar_11560377",
+    "title": "Ремонт на автостъкла на Ваш адрес - София",
+    "url": "https://bazar.bg/obiava-11560377/remont-na-awtostakla-na-wash-adres-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "смяна на ел табло софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0885 325 590",
+    "found_at": "2026-12-17 10:09",
+    "value_tier": "STANDARD"
   }
 }
