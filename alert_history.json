@@ -1662,5 +1662,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-17 14:06:00"
+  },
+  "bizbg_22baa49e57": {
+    "id": "bizbg_22baa49e57",
+    "title": "Диди 2008 ЕООД — Височинни ремонти, монтажи и демонтажи на стоманобетонни панели. ...",
+    "url": "https://www.business.bg/f-24023/didi-2008-eood.html",
+    "url_hash": "ff2da003925a65815c3f4579486bbc3d",
+    "phone": "0897383737",
+    "source": "Business.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 14:28:26"
   }
 }
