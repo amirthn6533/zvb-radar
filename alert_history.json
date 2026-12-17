@@ -1652,5 +1652,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-17 10:17:28"
+  },
+  "bazar_57107067": {
+    "id": "bazar_57107067",
+    "title": "EBRO s700 = Premium = 1.5 TGDI PHEV 540 градуса камера",
+    "url": "https://bazar.bg/obiava-57107067/ebro-s700-premium-1-5-tgdi-phev-540-gradusa-kamera",
+    "url_hash": "f44805991cefd243435d1a28f2097213",
+    "phone": "0894533522",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-17 14:06:00"
   }
 }
