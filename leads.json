@@ -1,32 +1,4 @@
 {
-  "zap_706011": {
-    "id": "zap_706011",
-    "title": "[Строителна Компания София] Активен обект: СКЛАДОВ РАБОТНИК – ПРИЕМЧИК",
-    "description": "СКЛАДОВ РАБОТНИК – ПРИЕМЧИК гр.София. 706011  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Производство › СКЛАДОВ РАБОТНИК – ПРИЕМЧИК Добавено в твоите Избрани обяви СКЛАДОВ РАБОТНИК – ПРИЕМЧИК За района на жк. Захарна фабрика, София, търсим: „СКЛАДОВ РАБОТНИК – ПРИЕМЧИК“ Компанията предлага: Старто",
-    "manager": "",
-    "url": "https://www.zaplata.bg/proizvodstvo/sofia/706011/skladov-rabotnik-priemchik/",
-    "source": "Zaplata.bg / KSB",
-    "keyword": "Активно строителство и електро в София",
-    "category": "contractor",
-    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
-    "location": "гр. София",
-    "phone": "0899 012 025",
-    "found_at": "2026-12-10 20:34",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
-  "bazar_38651138": {
-    "id": "bazar_38651138",
-    "title": "PS4 SLIM или PS4 PRO fan Sony PlayStation охладител вентилатор охлаждане",
-    "url": "https://bazar.bg/obiava-38651138/ps4-slim-ili-ps4-pro-fan-sony-playstation-ohladitel-wentilator-ohlazhdane",
-    "source": "Bazar.bg",
-    "keyword": "???????????? ?????????????????????????? ????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0886 689 964",
-    "found_at": "2026-12-12 04:30",
-    "value_tier": "SMALL_FAST_REPAIR"
-  },
   "bazar_56521756": {
     "id": "bazar_56521756",
     "title": "Ремонт на платки за климатици – Инверторна електроника",
@@ -203,5 +175,18 @@
     "phone": "0897 383 737",
     "found_at": "2026-12-17 14:25",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_56057653": {
+    "id": "bazar_56057653",
+    "title": "Продава кожени дивани и офис мебели",
+    "url": "https://bazar.bg/obiava-56057653/prodava-kozheni-divani-i-ofis-mebeli",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ??????????????????????????????",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0884 844 885",
+    "found_at": "2026-12-19 06:14",
+    "value_tier": "VIP_COMMERCIAL_VILLA"
   }
 }

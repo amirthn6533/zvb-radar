@@ -1672,5 +1672,15 @@
     "source": "Business.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-17 14:28:26"
+  },
+  "bazar_56057653": {
+    "id": "bazar_56057653",
+    "title": "Продава кожени дивани и офис мебели",
+    "url": "https://bazar.bg/obiava-56057653/prodava-kozheni-divani-i-ofis-mebeli",
+    "url_hash": "5c436b3946b750ff3bdb7b204ce3eb31",
+    "phone": "0884844885",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-19 06:21:42"
   }
 }
