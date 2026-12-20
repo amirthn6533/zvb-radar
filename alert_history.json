@@ -1721,5 +1721,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-20 21:34:39"
+  },
+  "bazar_57358707": {
+    "id": "bazar_57358707",
+    "title": "Електротехник София – Електроуслуги, ремонти и поддръжка",
+    "url": "https://bazar.bg/obiava-57358707/elektrotehnik-sofiia-elektrouslugi-remonti-i-poddrazhka",
+    "url_hash": "b14d644d5d6cd1b9492723e70b47493c",
+    "phone": "0879028242",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-20 23:06:49"
   }
 }

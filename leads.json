@@ -188,5 +188,18 @@
     "phone": "0887 606 660",
     "found_at": "2026-12-20 21:27",
     "value_tier": "STANDARD"
+  },
+  "bazar_57358707": {
+    "id": "bazar_57358707",
+    "title": "Електротехник София – Електроуслуги, ремонти и поддръжка",
+    "url": "https://bazar.bg/obiava-57358707/elektrotehnik-sofiia-elektrouslugi-remonti-i-poddrazhka",
+    "source": "Bazar.bg",
+    "keyword": "търся електротехник софия",
+    "category": "urgent_client",
+    "category_label": "🎯 Директен клиент / Спешна заявка (کارفرمای مستقیم)",
+    "location": "гр. София",
+    "phone": "0879 028 242",
+    "found_at": "2026-12-20 22:59",
+    "value_tier": "STANDARD"
   }
 }
