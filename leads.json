@@ -1,43 +1,4 @@
 {
-  "bazar_56521756": {
-    "id": "bazar_56521756",
-    "title": "Ремонт на платки за климатици – Инверторна електроника",
-    "url": "https://bazar.bg/obiava-56521756/remont-na-platki-za-klimatitsi-invertorna-elektronika",
-    "source": "Bazar.bg",
-    "keyword": "???????????? ?????????????????????????? ????",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0889 590 549",
-    "found_at": "2026-12-12 20:04",
-    "value_tier": "STANDARD"
-  },
-  "bazar_57087139": {
-    "id": "bazar_57087139",
-    "title": "Hyundai I40 1.7 CRDi 136 к.с. 6ск. / Nаvi / Камера / Панорама",
-    "url": "https://bazar.bg/obiava-57087139/hyundai-i40-1-7-crdi-136-k-s-6sk-navi-kamera-panorama",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ???? ??????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0895 618 234",
-    "found_at": "2026-12-13 05:40",
-    "value_tier": "STANDARD"
-  },
-  "bazar_54613392": {
-    "id": "bazar_54613392",
-    "title": "Вътрешни ремонти и довършителни работи в София",
-    "url": "https://bazar.bg/obiava-54613392/vatreshni-remonti-i-dovarshitelni-raboti-v-sofiia",
-    "source": "Bazar.bg",
-    "keyword": "ремонт на ел инсталация софия",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0879 180 132",
-    "found_at": "2026-12-13 08:42",
-    "value_tier": "STANDARD"
-  },
   "zap_706192": {
     "id": "zap_706192",
     "title": "[Строителна Компания София] Активен обект: Главен специалист гр.София, 12:37  часа на  15.12",
@@ -188,5 +149,18 @@
     "phone": "0884 844 885",
     "found_at": "2026-12-19 06:14",
     "value_tier": "VIP_COMMERCIAL_VILLA"
+  },
+  "bazar_28423156": {
+    "id": "bazar_28423156",
+    "title": "Топлоизолация с алпинисти, автовишка и скеле last minute. Светкавични топлоизолации последен момент",
+    "url": "https://bazar.bg/obiava-28423156/toploizolatsiia-s-alpinisti-awtowishka-i-skele-last-minute-swetkawichni-toploizolatsii-posleden-moment",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ???? ????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0888 535 727",
+    "found_at": "2026-12-20 13:53",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }
