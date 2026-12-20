@@ -1697,5 +1697,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-20 14:00:43"
+  },
+  "bazar_38099714": {
+    "id": "bazar_38099714",
+    "title": "Геймърска Видеокарта MSI GeForce RTX 2060 Gaming Z 6GB GDDR6 с LED-лампи",
+    "url": "https://bazar.bg/obiava-38099714/geymarska-wideokarta-msi-geforce-rtx-2060-gaming-z-6gb-gddr6-s-led-lampi",
+    "url_hash": "aa46ae1937fb58d6b04b68513deabb3d",
+    "phone": "0894854182",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-20 18:03:35"
   }
 }
