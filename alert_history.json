@@ -1731,5 +1731,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-20 23:06:49"
+  },
+  "zap_706411": {
+    "id": "zap_706411",
+    "title": "[МАКСИ ЛИФТ ЕООД] Активен обект: Асансьорен техник гр.София, 08:06  часа на  22.12",
+    "url": "https://www.zaplata.bg/remont-serviz-poddrazhka/sofia/706411/asansioren-tehnik/",
+    "url_hash": "480179fdfe5e1f8746c4691f7305ed32",
+    "phone": "0877078077",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-22 06:12:36"
   }
 }
