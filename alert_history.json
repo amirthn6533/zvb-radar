@@ -1741,5 +1741,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-22 06:12:36"
+  },
+  "zap_705160": {
+    "id": "zap_705160",
+    "title": "[Строителна Компания София] Активен обект: Медицинска сестра гр.София, 10:48  часа на  22.12",
+    "url": "https://www.zaplata.bg/zdraveopazvane-meditsinski-rabotnitsi/sofia/705160/meditsinska-sestra/",
+    "url_hash": "4b19f4db9e2b92ceb8f8cf08f0bb3671",
+    "phone": "0894367204",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-22 08:55:14"
   }
 }
