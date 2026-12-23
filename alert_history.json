@@ -1766,5 +1766,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-22 16:25:24"
+  },
+  "zap_567264": {
+    "id": "zap_567264",
+    "title": "[Строителна Компания София] Активен обект: Общи работници в  сладоледена фабрика, оператори на машини в Слов",
+    "url": "https://www.zaplata.bg/proizvodstvo/sofia/567264/obshti-rabotnitsi-v-sladoledena-fabrika-operatori-na-mashini-v-sloveniia/",
+    "url_hash": "2ac82fe07e20155b59187c060490e391",
+    "phone": "0878673890",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-23 08:35:34"
   }
 }
