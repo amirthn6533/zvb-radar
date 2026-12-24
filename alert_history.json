@@ -1765,7 +1765,8 @@
     "phone": "0879911007",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-22 16:25:24"
+    "alerted_at": "2026-12-24 09:11:00",
+    "digest_sent": true
   },
   "zap_567264": {
     "id": "zap_567264",
@@ -1775,7 +1776,8 @@
     "phone": "0878673890",
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
-    "alerted_at": "2026-12-23 08:35:34"
+    "alerted_at": "2026-12-24 09:11:00",
+    "digest_sent": true
   },
   "bazar_7709414": {
     "id": "bazar_7709414",
@@ -1785,6 +1787,7 @@
     "phone": "0888750046",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-24 04:23:07"
+    "alerted_at": "2026-12-24 09:11:00",
+    "digest_sent": true
   }
 }
