@@ -1809,5 +1809,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-26 15:38:48"
+  },
+  "bazar_21276385": {
+    "id": "bazar_21276385",
+    "title": "Автоключарски електронни услуги – София",
+    "url": "https://bazar.bg/obiava-21276385/avtoklyucharski-elektronni-uslugi-sofiia",
+    "url_hash": "109b10a18395898fdad38ead8925640e",
+    "phone": "0888453918",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-26 19:48:38"
   }
 }

@@ -149,5 +149,18 @@
     "phone": "0877 501 561",
     "found_at": "2026-12-26 15:31",
     "value_tier": "STANDARD"
+  },
+  "bazar_21276385": {
+    "id": "bazar_21276385",
+    "title": "Автоключарски електронни услуги – София",
+    "url": "https://bazar.bg/obiava-21276385/avtoklyucharski-elektronni-uslugi-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "смяна на ел табло софия",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0888 453 918",
+    "found_at": "2026-12-26 19:41",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }
