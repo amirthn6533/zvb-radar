@@ -1,71 +1,4 @@
 {
-  "bazar_54518218": {
-    "id": "bazar_54518218",
-    "title": "Сервиз в София – Ремонт на компютри,лаптопи, телевизори и малки електроуреди",
-    "url": "https://bazar.bg/obiava-54518218/serwiz-w-sofiia-remont-na-kompyutri-laptopi-telewizori-i-malki-elektrouredi",
-    "source": "Bazar.bg",
-    "keyword": "смяна на ел табло софия",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0899 184 553",
-    "found_at": "2026-12-17 10:09",
-    "value_tier": "STANDARD"
-  },
-  "bazar_11560377": {
-    "id": "bazar_11560377",
-    "title": "Ремонт на автостъкла на Ваш адрес - София",
-    "url": "https://bazar.bg/obiava-11560377/remont-na-awtostakla-na-wash-adres-sofiia",
-    "source": "Bazar.bg",
-    "keyword": "смяна на ел табло софия",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0885 325 590",
-    "found_at": "2026-12-17 10:09",
-    "value_tier": "STANDARD"
-  },
-  "bazar_57107067": {
-    "id": "bazar_57107067",
-    "title": "EBRO s700 = Premium = 1.5 TGDI PHEV 540 градуса камера",
-    "url": "https://bazar.bg/obiava-57107067/ebro-s700-premium-1-5-tgdi-phev-540-gradusa-kamera",
-    "source": "Bazar.bg",
-    "keyword": "смяна на ел табло софия",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0894 533 522",
-    "found_at": "2026-12-17 13:59",
-    "value_tier": "STANDARD"
-  },
-  "bizbg_22baa49e57": {
-    "id": "bizbg_22baa49e57",
-    "title": "Диди 2008 ЕООД — Височинни ремонти, монтажи и демонтажи на стоманобетонни панели. ...",
-    "description": "Височинни ремонти, монтажи и демонтажи на стоманобетонни панели. Фирмата извършва услуги в София и на територията на цялата страна!- Сандвич - панели и реклами - Подрязване и рязане на дървета - Поставяне на осветителни тела - Миене на фасади и прозорци - Боядисване.",
-    "email": "didi_2008_eood@abv.bg",
-    "url": "https://www.business.bg/f-24023/didi-2008-eood.html",
-    "source": "Business.bg",
-    "keyword": "🏠 Довършителни ремонти на апартаменти и офиси София (پروژه بازسازی)",
-    "category": "renovation",
-    "category_label": "🏠 Довършителни ремонти на апартаменти и офиси София (پروژه بازسازی)",
-    "location": "гр. София",
-    "phone": "0897 383 737",
-    "found_at": "2026-12-17 14:25",
-    "value_tier": "LARGE_TURNKEY_B2B"
-  },
-  "bazar_56057653": {
-    "id": "bazar_56057653",
-    "title": "Продава кожени дивани и офис мебели",
-    "url": "https://bazar.bg/obiava-56057653/prodava-kozheni-divani-i-ofis-mebeli",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ??????????????????????????????",
-    "category": "renovation",
-    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
-    "location": "гр. София",
-    "phone": "0884 844 885",
-    "found_at": "2026-12-19 06:14",
-    "value_tier": "VIP_COMMERCIAL_VILLA"
-  },
   "bazar_28423156": {
     "id": "bazar_28423156",
     "title": "Топлоизолация с алпинисти, автовишка и скеле last minute. Светкавични топлоизолации последен момент",
@@ -190,5 +123,18 @@
     "phone": "0888 750 046",
     "found_at": "2026-12-24 04:16",
     "value_tier": "STANDARD"
+  },
+  "bazar_49809441": {
+    "id": "bazar_49809441",
+    "title": "Зарядно за MacBook Pro и MacBook Air, 96W включва USB-C към USB-C кабел",
+    "url": "https://bazar.bg/obiava-49809441/zariadno-za-macbook-pro-i-macbook-air-96w-vklyuchva-usb-c-kam-usb-c-kabel",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????? ??????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0882 041 437",
+    "found_at": "2026-12-26 08:05",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }

@@ -1789,5 +1789,15 @@
     "location": "гр. София",
     "alerted_at": "2026-12-24 09:11:00",
     "digest_sent": true
+  },
+  "bazar_49809441": {
+    "id": "bazar_49809441",
+    "title": "Зарядно за MacBook Pro и MacBook Air, 96W включва USB-C към USB-C кабел",
+    "url": "https://bazar.bg/obiava-49809441/zariadno-za-macbook-pro-i-macbook-air-96w-vklyuchva-usb-c-kam-usb-c-kabel",
+    "url_hash": "067dc05e2d789c37a50c10c336d6cb32",
+    "phone": "0882041437",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-26 08:12:32"
   }
 }
