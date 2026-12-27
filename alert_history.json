@@ -1829,5 +1829,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-27 02:47:48"
+  },
+  "bazar_8114909": {
+    "id": "bazar_8114909",
+    "title": "Ремонт на всички видове хладилници,фризери и климатици по домовете с гаранция",
+    "url": "https://bazar.bg/obiava-8114909/remont-na-wsichki-widowe-hladilnitsi-frizeri-i-klimatitsi-po-domowete-s-garantsiia",
+    "url_hash": "edd04e692cbee06d8a05118aa31cace3",
+    "phone": "0889305360",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-27 06:30:22"
   }
 }
