@@ -1,56 +1,4 @@
 {
-  "bazar_28423156": {
-    "id": "bazar_28423156",
-    "title": "Топлоизолация с алпинисти, автовишка и скеле last minute. Светкавични топлоизолации последен момент",
-    "url": "https://bazar.bg/obiava-28423156/toploizolatsiia-s-alpinisti-awtowishka-i-skele-last-minute-swetkawichni-toploizolatsii-posleden-moment",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ???? ????????????????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0888 535 727",
-    "found_at": "2026-12-20 13:53",
-    "value_tier": "SMALL_FAST_REPAIR"
-  },
-  "bazar_38099714": {
-    "id": "bazar_38099714",
-    "title": "Геймърска Видеокарта MSI GeForce RTX 2060 Gaming Z 6GB GDDR6 с LED-лампи",
-    "url": "https://bazar.bg/obiava-38099714/geymarska-wideokarta-msi-geforce-rtx-2060-gaming-z-6gb-gddr6-s-led-lampi",
-    "source": "Bazar.bg",
-    "keyword": "???????????? ?????????????????????????? ????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0894 854 182",
-    "found_at": "2026-12-20 17:56",
-    "value_tier": "STANDARD"
-  },
-  "bazar_56663547": {
-    "id": "bazar_56663547",
-    "title": "Opel Mokka X 1.6i-115k.s-80000km!EURO6B-2017g-PDC-LED-NAVI",
-    "url": "https://bazar.bg/obiava-56663547/opel-mokka-x-1-6i-115k-s-80000km-euro6b-2017g-pdc-led-navi",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ???? ??????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0887 606 660",
-    "found_at": "2026-12-20 21:27",
-    "value_tier": "STANDARD"
-  },
-  "bazar_57358707": {
-    "id": "bazar_57358707",
-    "title": "Електротехник София – Електроуслуги, ремонти и поддръжка",
-    "url": "https://bazar.bg/obiava-57358707/elektrotehnik-sofiia-elektrouslugi-remonti-i-poddrazhka",
-    "source": "Bazar.bg",
-    "keyword": "търся електротехник софия",
-    "category": "urgent_client",
-    "category_label": "🎯 Директен клиент / Спешна заявка (کارفرمای مستقیم)",
-    "location": "гр. София",
-    "phone": "0879 028 242",
-    "found_at": "2026-12-20 22:59",
-    "value_tier": "STANDARD"
-  },
   "zap_706411": {
     "id": "zap_706411",
     "title": "[МАКСИ ЛИФТ ЕООД] Активен обект: Асансьорен техник гр.София, 08:06  часа на  22.12",
@@ -188,5 +136,18 @@
     "phone": "0889 305 360",
     "found_at": "2026-12-27 06:22",
     "value_tier": "STANDARD"
+  },
+  "bazar_57258083": {
+    "id": "bazar_57258083",
+    "title": "Коледни промоции 200",
+    "url": "https://bazar.bg/obiava-57258083/koledni-promotsii-200",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????????????????? ??????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0899 354 123",
+    "found_at": "2026-12-28 15:20",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }

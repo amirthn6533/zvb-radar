@@ -1839,5 +1839,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-27 06:30:22"
+  },
+  "bazar_57258083": {
+    "id": "bazar_57258083",
+    "title": "Коледни промоции 200",
+    "url": "https://bazar.bg/obiava-57258083/koledni-promotsii-200",
+    "url_hash": "d609e4843cddf3e2b2816bdbaef6c5b2",
+    "phone": "0899354123",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-28 15:27:49"
   }
 }
