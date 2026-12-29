@@ -1863,5 +1863,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-29 15:14:01"
+  },
+  "bazar_48553825": {
+    "id": "bazar_48553825",
+    "title": "Кабел за плейстейшън  SONY",
+    "url": "https://bazar.bg/obiava-48553825/kabel-za-pleysteyshan-sony",
+    "url_hash": "a7472590c17adc53b362774cd37231af",
+    "phone": "0882640693",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-29 15:59:27"
   }
 }

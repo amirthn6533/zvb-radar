@@ -132,5 +132,18 @@
     "phone": "0883 888 888",
     "found_at": "2026-12-29 15:07",
     "value_tier": "VIP_COMMERCIAL_VILLA"
+  },
+  "bazar_48553825": {
+    "id": "bazar_48553825",
+    "title": "Кабел за плейстейшън  SONY ",
+    "url": "https://bazar.bg/obiava-48553825/kabel-za-pleysteyshan-sony",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0882 640 693",
+    "found_at": "2026-12-29 15:52",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }
