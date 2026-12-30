@@ -1937,5 +1937,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 08:34:54"
+  },
+  "bazar_56939469": {
+    "id": "bazar_56939469",
+    "title": "Продава КЪЩА, гр. София, в.з.Американски колеж",
+    "url": "https://bazar.bg/obiava-56939469/prodava-kashta-gr-sofiia-v-z-amerikanski-kolezh",
+    "url_hash": "366ba7d4e2dd314ce9eb2404a4f6037f",
+    "phone": "0876989885",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 08:57:43"
   }
 }
