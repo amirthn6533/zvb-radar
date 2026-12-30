@@ -221,5 +221,18 @@
     "phone": "0888 513 001",
     "found_at": "2026-12-30 13:44",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_57457459": {
+    "id": "bazar_57457459",
+    "title": "Електротехник София — ремонт на ел. инсталации, табла, контакти, аварии",
+    "url": "https://bazar.bg/obiava-57457459/elektrotehnik-sofiia-remont-na-el-instalatsii-tabla-kontakti-avarii",
+    "source": "Bazar.bg",
+    "keyword": "ремонт на ел инсталация софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0878 330 637",
+    "found_at": "2026-12-30 14:00",
+    "value_tier": "SMALL_FAST_REPAIR"
   }
 }
