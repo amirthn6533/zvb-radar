@@ -1917,5 +1917,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 07:49:31"
+  },
+  "bazar_57383496": {
+    "id": "bazar_57383496",
+    "title": "Toyota Rav4 2.0i-150k.c./4x4/Navi/Koja/Xenon/Camera/Led/Euro-5",
+    "url": "https://bazar.bg/obiava-57383496/toyota-rav4-2-0i-150k-c-4x4-navi-koja-xenon-camera-led-euro-5",
+    "url_hash": "efbeb416a41a374bd23ceab2df677c69",
+    "phone": "0885515100",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 08:12:10"
   }
 }
