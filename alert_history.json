@@ -1887,5 +1887,25 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-29 17:52:48"
+  },
+  "bazar_54666869": {
+    "id": "bazar_54666869",
+    "title": "Nissan Qashqai 1.5DCI/ПРОМОЦИЯ РЕГИСТРАЦИЯ/КАМЕРА/LED/NAVI",
+    "url": "https://bazar.bg/obiava-54666869/nissan-qashqai-1-5dci-promotsiia-registratsiia-kamera-led-navi",
+    "url_hash": "8701cad2c3062c33eb2c8fd98ac4b209",
+    "phone": "0878503102",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 07:26:48"
+  },
+  "bazar_56987356": {
+    "id": "bazar_56987356",
+    "title": "Мини Багер,изкопни услуги,канал,събаря сгради",
+    "url": "https://bazar.bg/obiava-56987356/mini-bager-izkopni-uslugi-kanal-sabaria-sgradi",
+    "url_hash": "1687c1a28eaa082f6ec0d9fd63c2ee6d",
+    "phone": "0877968785",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 07:26:49"
   }
 }

@@ -143,5 +143,31 @@
     "phone": "0888 708 010",
     "found_at": "2026-12-29 17:45",
     "value_tier": "STANDARD"
+  },
+  "bazar_54666869": {
+    "id": "bazar_54666869",
+    "title": "Nissan Qashqai 1.5DCI/ПРОМОЦИЯ РЕГИСТРАЦИЯ/КАМЕРА/LED/NAVI",
+    "url": "https://bazar.bg/obiava-54666869/nissan-qashqai-1-5dci-promotsiia-registratsiia-kamera-led-navi",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ???? ????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0878 503 102",
+    "found_at": "2026-12-30 07:20",
+    "value_tier": "STANDARD"
+  },
+  "bazar_56987356": {
+    "id": "bazar_56987356",
+    "title": "Мини Багер,изкопни услуги,канал,събаря сгради",
+    "url": "https://bazar.bg/obiava-56987356/mini-bager-izkopni-uslugi-kanal-sabaria-sgradi",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ???? ????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0877 968 785",
+    "found_at": "2026-12-30 07:20",
+    "value_tier": "VIP_COMMERCIAL_VILLA"
   }
 }
