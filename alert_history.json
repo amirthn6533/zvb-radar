@@ -1907,5 +1907,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 07:26:49"
+  },
+  "bazar_57453863": {
+    "id": "bazar_57453863",
+    "title": "Ford Transit Custom 2.0TDCi ДЪЛГА БАЗА/3-МЕСТЕН/LED/PDC/Серв. история/",
+    "url": "https://bazar.bg/obiava-57453863/ford-transit-custom-2-0tdci-dalga-baza-3-mesten-led-pdc-serv-istoriia",
+    "url_hash": "c8ecf056074d9bb3760335db734c2843",
+    "phone": "0896723601",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 07:49:31"
   }
 }
