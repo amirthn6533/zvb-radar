@@ -1971,5 +1971,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 14:07:59"
+  },
+  "bazar_53839957": {
+    "id": "bazar_53839957",
+    "title": "Ремонт на лаптоп сервиз за компютри София",
+    "url": "https://bazar.bg/obiava-53839957/remont-na-laptop-serwiz-za-kompyutri-sofiia",
+    "url_hash": "8108ca5442280a1c577f411f53e12381",
+    "phone": "0896665683",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 21:07:22"
   }
 }

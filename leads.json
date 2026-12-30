@@ -234,5 +234,18 @@
     "phone": "0878 330 637",
     "found_at": "2026-12-30 14:00",
     "value_tier": "SMALL_FAST_REPAIR"
+  },
+  "bazar_53839957": {
+    "id": "bazar_53839957",
+    "title": "Ремонт на лаптоп сервиз за компютри София",
+    "url": "https://bazar.bg/obiava-53839957/remont-na-laptop-serwiz-za-kompyutri-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "смяна на ел табло софия",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0896 665 683",
+    "found_at": "2026-12-30 21:00",
+    "value_tier": "STANDARD"
   }
 }
