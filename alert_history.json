@@ -1951,5 +1951,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 08:57:43"
+  },
+  "zap_706547": {
+    "id": "zap_706547",
+    "title": "[Строителна Компания София] Активен обект: Аранжор-флорист гр.София, 15:43  часа на  30.12",
+    "url": "https://www.zaplata.bg/prodavachi-i-pomoshten-personal/sofia/706547/aranzhor-florist/",
+    "url_hash": "f2e9c14696c681e0dd2796a1f808e0fb",
+    "phone": "0888513001",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-30 13:44:49"
   }
 }
