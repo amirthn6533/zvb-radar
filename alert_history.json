@@ -2056,5 +2056,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-31 12:57:52"
+  },
+  "bazar_53178946": {
+    "id": "bazar_53178946",
+    "title": "LED видеопроектор UNIC UC 46.",
+    "url": "https://bazar.bg/obiava-53178946/led-wideoproektor-unic-uc-46",
+    "url_hash": "94240cdb0cfca1216294fa9aa2196d37",
+    "phone": "0885776829",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 13:21:43"
   }
 }
