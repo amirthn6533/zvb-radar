@@ -2086,5 +2086,15 @@
     "source": "Zaplata.bg / KSB",
     "location": "гр. София",
     "alerted_at": "2026-12-31 14:23:31"
+  },
+  "bazar_54963237": {
+    "id": "bazar_54963237",
+    "title": "VW Golf 1.4 Бензин Климатик",
+    "url": "https://bazar.bg/obiava-54963237/vw-golf-1-4-benzin-klimatik",
+    "url_hash": "11f0a9596553d8b43009bf808d4587d5",
+    "phone": "0888085060",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 21:05:25"
   }
 }
