@@ -1,17 +1,4 @@
 {
-  "bazar_7709414": {
-    "id": "bazar_7709414",
-    "title": "Роло щори /без пробиване/ на немския производител Гардиния. Монтаж",
-    "url": "https://bazar.bg/obiava-7709414/rolo-shtori-bez-probiwane-na-nemskiia-proizwoditel-gardiniia-montazh",
-    "source": "Bazar.bg",
-    "keyword": "?????????? ?????????????? ??????????????",
-    "category": "direct_electrical",
-    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
-    "location": "гр. София",
-    "phone": "0888 750 046",
-    "found_at": "2026-12-24 04:16",
-    "value_tier": "STANDARD"
-  },
   "bazar_49809441": {
     "id": "bazar_49809441",
     "title": "Зарядно за MacBook Pro и MacBook Air, 96W включва USB-C към USB-C кабел",
@@ -259,6 +246,19 @@
     "location": "гр. София",
     "phone": "0883 319 571",
     "found_at": "2026-12-31 00:31",
+    "value_tier": "STANDARD"
+  },
+  "bazar_52876720": {
+    "id": "bazar_52876720",
+    "title": "Subaru XV 2.0/4x4/Италия/Камера",
+    "url": "https://bazar.bg/obiava-52876720/subaru-xv-2-0-4x4-italiia-kamera",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ???? ????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0886 341 730",
+    "found_at": "2026-12-31 07:32",
     "value_tier": "STANDARD"
   }
 }

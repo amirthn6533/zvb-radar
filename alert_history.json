@@ -1991,5 +1991,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-31 00:38:11"
+  },
+  "bazar_52876720": {
+    "id": "bazar_52876720",
+    "title": "Subaru XV 2.0/4x4/Италия/Камера",
+    "url": "https://bazar.bg/obiava-52876720/subaru-xv-2-0-4x4-italiia-kamera",
+    "url_hash": "33a2c604f983e890dbd41cad65014d81",
+    "phone": "0886341730",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 07:39:23"
   }
 }
