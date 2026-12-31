@@ -2036,5 +2036,25 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-31 08:47:05"
+  },
+  "bazar_56775017": {
+    "id": "bazar_56775017",
+    "title": "Автовишка Друга марка PAUS-Строителен асансьор / хаспел 21 метра",
+    "url": "https://bazar.bg/obiava-56775017/avtovishka-druga-marka-paus-stroitelen-asansor-haspel-21-metra",
+    "url_hash": "cead0a736bd9504c9824841549c928cb",
+    "phone": "0878951641",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 12:57:51"
+  },
+  "zap_706552": {
+    "id": "zap_706552",
+    "title": "[Строителна Компания София] Активен обект: Директор на дирекция „Вътрешна сигурност” гр.София, 13:01  часа н",
+    "url": "https://www.zaplata.bg/darzhavna-administratsiia/sofia/706552/direktor-na-direktsiia-vatreshna-sigurnost/",
+    "url_hash": "025f0ec23bb622f4eef112ce71df5a5b",
+    "phone": "029401561",
+    "source": "Zaplata.bg / KSB",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 12:57:52"
   }
 }

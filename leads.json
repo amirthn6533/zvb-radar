@@ -299,5 +299,33 @@
     "phone": "0887 780 808",
     "found_at": "2026-12-31 08:40",
     "value_tier": "STANDARD"
+  },
+  "bazar_56775017": {
+    "id": "bazar_56775017",
+    "title": "Автовишка Друга марка PAUS-Строителен асансьор / хаспел 21 метра",
+    "url": "https://bazar.bg/obiava-56775017/avtovishka-druga-marka-paus-stroitelen-asansor-haspel-21-metra",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0878 951 641",
+    "found_at": "2026-12-31 12:49",
+    "value_tier": "STANDARD"
+  },
+  "zap_706552": {
+    "id": "zap_706552",
+    "title": "[Строителна Компания София] Активен обект: Директор на дирекция „Вътрешна сигурност” гр.София, 13:01  часа н",
+    "description": "Директор на дирекция „Вътрешна сигурност” гр.София. 706552  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Държавна администрация › Директор на дирекция „Вътрешна сигурност” Добавено в твоите Избрани обяви Директор на дирекция „Вътрешна сигурност” КОМИСИЯ ЗА ПРОТИВОДЕЙСТВИЕ НА КОРУПЦИЯТА На основание ",
+    "manager": "",
+    "url": "https://www.zaplata.bg/darzhavna-administratsiia/sofia/706552/direktor-na-direktsiia-vatreshna-sigurnost/",
+    "source": "Zaplata.bg / KSB",
+    "keyword": "Активно строителство и електро в София",
+    "category": "contractor",
+    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
+    "location": "гр. София",
+    "phone": "02 940 15 61",
+    "found_at": "2026-12-31 12:57",
+    "value_tier": "LARGE_TURNKEY_B2B"
   }
 }
