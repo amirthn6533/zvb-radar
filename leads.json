@@ -340,5 +340,33 @@
     "phone": "0885 776 829",
     "found_at": "2026-12-31 13:13",
     "value_tier": "STANDARD"
+  },
+  "bazar_56757681": {
+    "id": "bazar_56757681",
+    "title": "Пътна помощ и репатрак София – транспорт на строителна техника и материали.",
+    "url": "https://bazar.bg/obiava-56757681/patna-pomosht-i-repatrak-sofiia-transport-na-stroitelna-tehnika-i-materiali",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "contractor",
+    "category_label": "🏗 Голям обект / Строител и Главен изпълнител (پروژه بزرگ ساختمانی)",
+    "location": "гр. София",
+    "phone": "0876 443 733",
+    "found_at": "2026-12-31 14:16",
+    "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "zap_706541": {
+    "id": "zap_706541",
+    "title": "[ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД] Активен обект: Търговски представител на ел. материали гр.София, 16:19  часа на ",
+    "description": "Търговски представител на ел. материали гр.София. 706541  - обява за работа в Zaplata.bg Кандидатствай Сподели Добави в Избрани Резултати от търсенето › Бизнес, Консултантски услуги › Търговски представител на ел. материали Добавено в твоите Избрани обяви Търговски представител на ел. материали HR Business Partner е надежден партньор в подбора на п",
+    "manager": "",
+    "url": "https://www.zaplata.bg/biznes-konsultantski-uslugi/sofia/706541/targovski-predstavitel-na-el-materiali/",
+    "source": "Zaplata.bg / KSB",
+    "keyword": "Активно строителство и електро в София",
+    "category": "contractor",
+    "category_label": "🏗 Активен строителен обект в София (پروژه فعال ساختمانی)",
+    "location": "гр. София",
+    "phone": "0878 997 196",
+    "found_at": "2026-12-31 14:23",
+    "value_tier": "LARGE_TURNKEY_B2B"
   }
 }
