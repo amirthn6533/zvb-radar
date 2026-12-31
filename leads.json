@@ -247,5 +247,18 @@
     "phone": "0896 665 683",
     "found_at": "2026-12-30 21:00",
     "value_tier": "STANDARD"
+  },
+  "bazar_57127536": {
+    "id": "bazar_57127536",
+    "title": "2 книги на Рангел Вълчанов. \"Всички ще умрем... и Ура! Най-после и онемях.\"",
+    "url": "https://bazar.bg/obiava-57127536/2-knigi-na-rangel-valchanov-vsichki-shte-umrem-i-ura-nay-posle-i-onemiah",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ???? ????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0883 319 571",
+    "found_at": "2026-12-31 00:31",
+    "value_tier": "STANDARD"
   }
 }

@@ -1981,5 +1981,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2026-12-30 21:07:22"
+  },
+  "bazar_57127536": {
+    "id": "bazar_57127536",
+    "title": "2 книги на Рангел Вълчанов. \"Всички ще умрем... и Ура! Най-после и онемях.\"",
+    "url": "https://bazar.bg/obiava-57127536/2-knigi-na-rangel-valchanov-vsichki-shte-umrem-i-ura-nay-posle-i-onemiah",
+    "url_hash": "ce7fa6bd6c53b60b574c08f71cb0600a",
+    "phone": "0883319571",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2026-12-31 00:38:11"
   }
 }
