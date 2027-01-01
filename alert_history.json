@@ -2126,5 +2126,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-01 06:45:15"
+  },
+  "bazar_56764738": {
+    "id": "bazar_56764738",
+    "title": "Двустаен апартамент подд наем",
+    "url": "https://bazar.bg/obiava-56764738/dvustaen-apartament-podd-naem",
+    "url_hash": "0eea6adb39209615e3186f4d0a4849a0",
+    "phone": "0877421706",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 07:30:27"
   }
 }

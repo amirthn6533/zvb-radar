@@ -420,5 +420,18 @@
     "phone": "0886 009 031",
     "found_at": "2027-01-01 06:38",
     "value_tier": "STANDARD"
+  },
+  "bazar_56764738": {
+    "id": "bazar_56764738",
+    "title": "Двустаен апартамент подд наем",
+    "url": "https://bazar.bg/obiava-56764738/dvustaen-apartament-podd-naem",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0877 421 706",
+    "found_at": "2027-01-01 07:23",
+    "value_tier": "STANDARD"
   }
 }
