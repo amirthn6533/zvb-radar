@@ -2188,5 +2188,25 @@
     "location": "гр. София",
     "alerted_at": "2027-01-01 18:00:22",
     "digest_sent": true
+  },
+  "bazar_57164621": {
+    "id": "bazar_57164621",
+    "title": "Piaggio Beverly 400S* ABS* TCS* KEYLESS* LED* КУФАР",
+    "url": "https://bazar.bg/obiava-57164621/piaggio-beverly-400s-abs-tcs-keyless-led-kufar",
+    "url_hash": "36ef52bae41e544f521a27888a768b9a",
+    "phone": "0899800801",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 22:25:03"
+  },
+  "bazar_57171968": {
+    "id": "bazar_57171968",
+    "title": "Мобилен климатик",
+    "url": "https://bazar.bg/obiava-57171968/mobilen-klimatik",
+    "url_hash": "b752c42b9b6bc4fc32ac98d8e345eba4",
+    "phone": "0876849210",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 22:25:04"
   }
 }

@@ -485,5 +485,31 @@
     "phone": "0898 756 385",
     "found_at": "2027-01-01 17:34",
     "value_tier": "LARGE_TURNKEY_B2B"
+  },
+  "bazar_57164621": {
+    "id": "bazar_57164621",
+    "title": "Piaggio Beverly 400S* ABS* TCS* KEYLESS* LED* КУФАР",
+    "url": "https://bazar.bg/obiava-57164621/piaggio-beverly-400s-abs-tcs-keyless-led-kufar",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ??????????????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0899 800 801",
+    "found_at": "2027-01-01 22:17",
+    "value_tier": "STANDARD"
+  },
+  "bazar_57171968": {
+    "id": "bazar_57171968",
+    "title": "Мобилен климатик",
+    "url": "https://bazar.bg/obiava-57171968/mobilen-klimatik",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ??????????????????????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0876 849 210",
+    "found_at": "2027-01-01 22:17",
+    "value_tier": "STANDARD"
   }
 }
