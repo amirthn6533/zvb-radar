@@ -2029,7 +2029,8 @@
     "phone": "0877815628",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-31 08:24:32"
+    "alerted_at": "2027-01-01 18:00:22",
+    "digest_sent": true
   },
   "bazar_51640576": {
     "id": "bazar_51640576",
@@ -2039,7 +2040,8 @@
     "phone": "0887780808",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-31 08:47:05"
+    "alerted_at": "2027-01-01 18:00:22",
+    "digest_sent": true
   },
   "bazar_56775017": {
     "id": "bazar_56775017",
@@ -2049,7 +2051,8 @@
     "phone": "0878951641",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-31 12:57:51"
+    "alerted_at": "2027-01-01 18:00:22",
+    "digest_sent": true
   },
   "zap_706552": {
     "id": "zap_706552",
@@ -2070,7 +2073,8 @@
     "phone": "0885776829",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2026-12-31 13:21:43"
+    "alerted_at": "2027-01-01 18:00:22",
+    "digest_sent": true
   },
   "bazar_56757681": {
     "id": "bazar_56757681",
@@ -2182,6 +2186,7 @@
     "phone": "0898756385",
     "source": "Bazar.bg",
     "location": "гр. София",
-    "alerted_at": "2027-01-01 17:42:22"
+    "alerted_at": "2027-01-01 18:00:22",
+    "digest_sent": true
   }
 }
