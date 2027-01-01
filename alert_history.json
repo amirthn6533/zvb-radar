@@ -2143,5 +2143,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-01 07:30:27"
+  },
+  "bazar_56708225": {
+    "id": "bazar_56708225",
+    "title": "Skoda Octavia 2.0TSI* АВТОМАТИК* ШВЕЙЦАРИЯ* НАВИ* КАМЕРА*",
+    "url": "https://bazar.bg/obiava-56708225/skoda-octavia-2-0tsi-avtomatik-shveytsariia-navi-kamera",
+    "url_hash": "7b45553b7dda3a753bb0f0aa2098273b",
+    "phone": "0885776654",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 14:36:53"
   }
 }
