@@ -2106,5 +2106,25 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-01 06:22:40"
+  },
+  "bazar_55609758": {
+    "id": "bazar_55609758",
+    "title": "усилвател JVC AX-2 2+60w",
+    "url": "https://bazar.bg/obiava-55609758/usilvatel-jvc-ax-2-2-60w",
+    "url_hash": "a199c34010e4f254c8163285ede1de4b",
+    "phone": "0894723072",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 06:45:14"
+  },
+  "bazar_47583006": {
+    "id": "bazar_47583006",
+    "title": "Индивидуални уроци по БЕЛ -гр.София",
+    "url": "https://bazar.bg/obiava-47583006/indiwidualni-urotsi-po-bel-gr-sofiia",
+    "url_hash": "355a91ca9eb17ebc044afe132000b91b",
+    "phone": "0886009031",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-01 06:45:15"
   }
 }

@@ -394,5 +394,31 @@
     "phone": "0899 770 085",
     "found_at": "2027-01-01 06:15",
     "value_tier": "VIP_COMMERCIAL_VILLA"
+  },
+  "bazar_55609758": {
+    "id": "bazar_55609758",
+    "title": "усилвател JVC AX-2 2+60w",
+    "url": "https://bazar.bg/obiava-55609758/usilvatel-jvc-ax-2-2-60w",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0894 723 072",
+    "found_at": "2027-01-01 06:38",
+    "value_tier": "STANDARD"
+  },
+  "bazar_47583006": {
+    "id": "bazar_47583006",
+    "title": "Индивидуални уроци по БЕЛ -гр.София",
+    "url": "https://bazar.bg/obiava-47583006/indiwidualni-urotsi-po-bel-gr-sofiia",
+    "source": "Bazar.bg",
+    "keyword": "???????????? ?????????????????????????? ????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0886 009 031",
+    "found_at": "2027-01-01 06:38",
+    "value_tier": "STANDARD"
   }
 }
