@@ -2238,5 +2238,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 05:30:03"
+  },
+  "bazar_55698320": {
+    "id": "bazar_55698320",
+    "title": "продава 4-стаен апартамент",
+    "url": "https://bazar.bg/obiava-55698320/prodava-4-staen-apartament",
+    "url_hash": "f6b6c32b34ce80d28af3ce267daa6280",
+    "phone": "0896753676",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 07:25:50"
   }
 }

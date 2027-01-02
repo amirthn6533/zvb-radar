@@ -550,5 +550,18 @@
     "phone": "0894 700 233",
     "found_at": "2027-01-02 05:22",
     "value_tier": "STANDARD"
+  },
+  "bazar_55698320": {
+    "id": "bazar_55698320",
+    "title": "продава 4-стаен апартамент",
+    "url": "https://bazar.bg/obiava-55698320/prodava-4-staen-apartament",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????????????????? ??????????",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0896 753 676",
+    "found_at": "2027-01-02 07:18",
+    "value_tier": "STANDARD"
   }
 }
