@@ -2218,5 +2218,25 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 04:20:41"
+  },
+  "bazar_53366565": {
+    "id": "bazar_53366565",
+    "title": "Продава тристаен апартамент пред АКТ 15, с гледка към Витоша",
+    "url": "https://bazar.bg/obiava-53366565/prodawa-tristaen-apartament-pred-akt-15-s-gledka-kam-witosha",
+    "url_hash": "1312f23d70d18ca573f93152c6c1cfba",
+    "phone": "0888118101",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 05:30:02"
+  },
+  "bazar_31501959": {
+    "id": "bazar_31501959",
+    "title": "Експресна инсталация и преинсталация на лаптопи и компютри. 30 Евро",
+    "url": "https://bazar.bg/obiava-31501959/ekspresna-instalatsiia-i-preinstalatsiia-na-laptopi-i-kompyutri-30-ewro",
+    "url_hash": "d48c275216749095796f0b48ac688252",
+    "phone": "0894700233",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 05:30:03"
   }
 }

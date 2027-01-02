@@ -524,5 +524,31 @@
     "phone": "0883 535 666",
     "found_at": "2027-01-02 04:15",
     "value_tier": "STANDARD"
+  },
+  "bazar_53366565": {
+    "id": "bazar_53366565",
+    "title": "Продава тристаен апартамент пред АКТ 15, с гледка към Витоша",
+    "url": "https://bazar.bg/obiava-53366565/prodawa-tristaen-apartament-pred-akt-15-s-gledka-kam-witosha",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????????????????? ??????????",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0888 118 101",
+    "found_at": "2027-01-02 05:22",
+    "value_tier": "SMALL_FAST_REPAIR"
+  },
+  "bazar_31501959": {
+    "id": "bazar_31501959",
+    "title": "Експресна инсталация и преинсталация на лаптопи и компютри. 30 Евро",
+    "url": "https://bazar.bg/obiava-31501959/ekspresna-instalatsiia-i-preinstalatsiia-na-laptopi-i-kompyutri-30-ewro",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????????????????? ??????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0894 700 233",
+    "found_at": "2027-01-02 05:22",
+    "value_tier": "STANDARD"
   }
 }
