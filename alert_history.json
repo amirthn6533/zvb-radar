@@ -2302,5 +2302,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 15:10:31"
+  },
+  "bazar_57479414": {
+    "id": "bazar_57479414",
+    "title": "Ролетки, щори, комарници и довършителни работи",
+    "url": "https://bazar.bg/obiava-57479414/roletki-shtori-komarnitsi-i-dovarshitelni-raboti",
+    "url_hash": "f746a77e0a3174673fc9522d2000624e",
+    "phone": "0877955580",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 17:13:03"
   }
 }
