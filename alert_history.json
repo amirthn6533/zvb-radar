@@ -2272,5 +2272,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 10:40:46"
+  },
+  "bazar_54722135": {
+    "id": "bazar_54722135",
+    "title": "Каравана Tabbert Bellini 620 Автономна, три солара инвертор и още",
+    "url": "https://bazar.bg/obiava-54722135/karavana-tabbert-bellini-620-avtonomna-tri-solara-invertor-i-oshte",
+    "url_hash": "2151bb542678f4baf9d9efecc9219919",
+    "phone": "0887373879",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 13:36:17"
   }
 }
