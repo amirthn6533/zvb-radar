@@ -589,5 +589,18 @@
     "phone": "0887 373 879",
     "found_at": "2027-01-02 13:28",
     "value_tier": "VIP_CCTV_SECURITY_NET"
+  },
+  "bazar_57185473": {
+    "id": "bazar_57185473",
+    "title": "Той Пудел джудже",
+    "url": "https://bazar.bg/obiava-57185473/toy-pudel-dzhudzhe",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????? ??????????????",
+    "category": "direct_electrical",
+    "category_label": "⚡ Електроинсталации, Табла, Камери и Солари (تأسیسات برق و دوربین)",
+    "location": "гр. София",
+    "phone": "0878 776 045",
+    "found_at": "2027-01-02 14:15",
+    "value_tier": "STANDARD"
   }
 }

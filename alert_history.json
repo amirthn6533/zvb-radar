@@ -2282,5 +2282,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 13:36:17"
+  },
+  "bazar_57185473": {
+    "id": "bazar_57185473",
+    "title": "Той Пудел джудже",
+    "url": "https://bazar.bg/obiava-57185473/toy-pudel-dzhudzhe",
+    "url_hash": "688a2f6d00ef67c611c9e33727f89669",
+    "phone": "0878776045",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 14:23:29"
   }
 }
