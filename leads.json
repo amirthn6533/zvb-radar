@@ -602,5 +602,18 @@
     "phone": "0878 776 045",
     "found_at": "2027-01-02 14:15",
     "value_tier": "STANDARD"
+  },
+  "bazar_57478276": {
+    "id": "bazar_57478276",
+    "title": "Къща за продаване в София надежда 3",
+    "url": "https://bazar.bg/obiava-57478276/kashta-za-prodavane-v-sofiia-nadezhda-3",
+    "source": "Bazar.bg",
+    "keyword": "?????????? ?????????????? ??????????????",
+    "category": "renovation",
+    "category_label": "🏠 Ремонт и преустройство на сграда/жилище (پروژه بازسازی و نوسازی)",
+    "location": "гр. София",
+    "phone": "0877 517 770",
+    "found_at": "2027-01-02 15:02",
+    "value_tier": "VIP_COMMERCIAL_VILLA"
   }
 }

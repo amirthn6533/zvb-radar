@@ -2292,5 +2292,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 14:23:29"
+  },
+  "bazar_57478276": {
+    "id": "bazar_57478276",
+    "title": "Къща за продаване в София надежда 3",
+    "url": "https://bazar.bg/obiava-57478276/kashta-za-prodavane-v-sofiia-nadezhda-3",
+    "url_hash": "1780a2ae6a331bf3d623b7cb64bcb44c",
+    "phone": "0877517770",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 15:10:31"
   }
 }
