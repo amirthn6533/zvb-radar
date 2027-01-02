@@ -2262,5 +2262,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 08:35:20"
+  },
+  "bazar_39724415": {
+    "id": "bazar_39724415",
+    "title": "Седалка-биде с вграден смесител. Универсална, Италианска",
+    "url": "https://bazar.bg/obiava-39724415/sedalka-bide-s-wgraden-smesitel-uniwersalna-italianska",
+    "url_hash": "2b5172200c641496e3c85eeb90458e56",
+    "phone": "0896804081",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 10:40:46"
   }
 }
