@@ -2248,5 +2248,15 @@
     "source": "Bazar.bg",
     "location": "гр. София",
     "alerted_at": "2027-01-02 07:25:50"
+  },
+  "bazar_43239073": {
+    "id": "bazar_43239073",
+    "title": "Kурс “Строител“ и „Строител-монтажник“ - за цялата страна",
+    "url": "https://bazar.bg/obiava-43239073/kurs-stroitel-i-stroitel-montazhnik-za-tsialata-strana",
+    "url_hash": "3e64d5922966bed0d4749861ce89a6db",
+    "phone": "0888871393",
+    "source": "Bazar.bg",
+    "location": "гр. София",
+    "alerted_at": "2027-01-02 08:35:20"
   }
 }
